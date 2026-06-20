@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const skills = [
   { name: "HTML", color: "bg-primary", icon: "https://cdn.simpleicons.org/html5" },
   { name: "TailwindCSS", color: "bg-cyan-vivid", icon: "https://cdn.simpleicons.org/tailwindcss" },
-  { name: "CSS", color: "bg-secondary", icon: "https://cdn.simpleicons.org/css3" },
+  { name: "CSS", color: "bg-secondary", icon: "https://cdn.simpleicons.org/css" },
   { name: "JavaScript", color: "bg-accent", icon: "https://cdn.simpleicons.org/javascript" },
   { name: "React", color: "bg-primary", icon: "https://cdn.simpleicons.org/react" },
   { name: "Django", color: "bg-secondary", icon: "https://cdn.simpleicons.org/django" },

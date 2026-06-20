@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Twitter, Linkedin, Github, ArrowRight } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import Profile from "./assets/profile.svg";
+import Profile from "./assets/Zayd.png";
 
 const FloatingShape = ({ color, size, top, left, delay, rotate }) => (
     <motion.div
@@ -111,7 +111,7 @@ export default function Header() {
                             alt="Profile"
                             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                         />
-                        <div className="absolute inset-0 bg-secondary/20 mix-blend-multiply group-hover:bg-transparent transition-colors duration-500" />
+                        <div className="absolute inset-0 mix-blend-multiply group-hover:bg-transparent transition-colors duration-500" />
                     </div>
 
                     {/* Floating decoration in the image area */}
