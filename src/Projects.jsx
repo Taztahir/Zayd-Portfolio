@@ -7,6 +7,8 @@ import ClipfyImage1 from "./assets/Clipfy1.png";
 import SparkcodeImage from "./assets/Sparkcode.png";
 import FootflexImage from "./assets/FootFlex.png";
 import TechondemandImage from "./assets/TechOnDemand.png";
+import FormleeImage from "./assets/Formlee.png";
+import PaysmallImage from "./assets/Paysmall.png";
 
 const WindowHeader = ({ title, color = "bg-black" }) => (
   <div className={`${color} p-2 border-b-[3px] border-black flex justify-between items-center`}>
@@ -66,6 +68,24 @@ const ProjectCard = ({ image, category, title, description, tags, links, color =
 export default function RecentProjects() {
   const projects = [
     {
+      image: FormleeImage,
+      category: "SaaS Platform",
+      title: "Formlee",
+      description: "Embed secure, spam-proof forms into any website with one line of code. Collect submissions and manage it all from one place.",
+      tags: ["Next.js", "Tailwind", "Shadcn", "Typescript",],
+      links: "https://formlee.vercel.app/",
+      color: "bg-secondary"
+    },
+    {
+      image: PaysmallImage,
+      category: "Nomba Hackathon",
+      title: "PaySmall",
+      description: "A high-performance educational platform for modern developers. Clean architecture and seamless UX.",
+      tags: ["NextJs", "Nomba API", "Tailwind", "Shadcn"],
+      links: "https://pay-small.vercel.app/",
+      color: "bg-yellow-500"
+    },
+    {
       image: TechondemandImage,
       category: "IT Solutions",
       title: "Tech on demand",
@@ -101,6 +121,7 @@ export default function RecentProjects() {
       links: "https://sparkcodeacademy.vercel.app/",
       color: "bg-primary"
     },
+
   ];
 
   return (
