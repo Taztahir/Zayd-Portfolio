@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Trophy, Briefcase, Grid, Crown, ArrowUpRight } from "lucide-react";
 import { motion, useInView } from "framer-motion";
-import AboutImage from "./assets/about-1.png";
+import AboutImage from "./assets/about-1.webp";
 
 const statsData = [
   { icon: <Trophy size={40} />, value: 100, suffix: "%", label: "Achievements", color: "bg-primary" },
@@ -33,33 +33,36 @@ const Counter = ({ value, suffix, inView }) => {
   );
 };
 
+const StatCard = ({ stat, index }) => {
+  const ref = React.useRef(null);
+  const inView = useInView(ref, { once: true, amount: 0.4 });
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ rotate: index % 2 === 0 ? 3 : -3, scale: 0.9 }}
+      whileInView={{ rotate: index % 2 === 0 ? -2 : 2, scale: 1 }}
+      whileHover={{ rotate: 0, scale: 1.05 }}
+      className={`flex flex-col items-center text-center p-8 border-[3px] border-black shadow-brutal ${stat.color} transition-all`}
+    >
+      <div className="bg-white border-[3px] border-black p-4 mb-4 shadow-brutal-hover">
+        {stat.icon}
+      </div>
+      <Counter value={stat.value} suffix={stat.suffix} inView={inView} />
+      <p className="font-black uppercase text-sm mt-2">{stat.label}</p>
+    </motion.div>
+  );
+};
+
 const About = () => {
   return (
     <section id="about" className="py-24 bg-white border-b-[3px] border-black overflow-hidden px-6">
       <div className="max-w-7xl mx-auto">
         {/* Stats Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-24">
-          {statsData.map((stat, index) => {
-            const ref = React.useRef(null);
-            const inView = useInView(ref, { once: true, amount: 0.4 });
-
-            return (
-              <motion.div
-                ref={ref}
-                key={index}
-                initial={{ rotate: index % 2 === 0 ? 3 : -3, scale: 0.9 }}
-                whileInView={{ rotate: index % 2 === 0 ? -2 : 2, scale: 1 }}
-                whileHover={{ rotate: 0, scale: 1.05 }}
-                className={`flex flex-col items-center text-center p-8 border-[3px] border-black shadow-brutal ${stat.color} transition-all`}
-              >
-                <div className="bg-white border-[3px] border-black p-4 mb-4 shadow-brutal-hover">
-                  {stat.icon}
-                </div>
-                <Counter value={stat.value} suffix={stat.suffix} inView={inView} />
-                <p className="font-black uppercase text-sm mt-2">{stat.label}</p>
-              </motion.div>
-            );
-          })}
+          {statsData.map((stat, index) => (
+            <StatCard key={index} stat={stat} index={index} />
+          ))}
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -106,6 +109,8 @@ const About = () => {
               <img
                 src={AboutImage}
                 alt="Zayd"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-500"
               />
               <div className="absolute inset-x-0 bottom-0 bg-black py-2 px-4 translate-y-full group-hover:translate-y-0 transition-transform">

@@ -17,7 +17,7 @@ export default function Specialization() {
       icon: <Smartphone size={48} />,
       title: "Mobile Apps",
       desc: "Transforming clashing ideas into interactive, high-performance digital experiences.",
-      projects: "5+ PROJECTS",
+      projects: "2+ PROJECTS",
       color: "bg-secondary"
     },
     {
@@ -25,17 +25,17 @@ export default function Specialization() {
       icon: <Terminal size={48} />,
       title: "Backend Magic",
       desc: "Architecting robust systems that hold the chaos together with precision logic.",
-      projects: "12+ PROJECTS",
+      projects: "2+ PROJECTS",
       color: "bg-accent"
     },
-    {
-      id: 4,
-      icon: <Cpu size={48} />,
-      title: "AI & Automation",
-      desc: "Integrating intelligent agents into workflows to redefine the possible.",
-      projects: "5+ PROJECTS",
-      color: "bg-cyan-vivid"
-    },
+    // {
+    //   id: 4,
+    //   icon: <Cpu size={48} />,
+    //   title: "AI & Automation",
+    //   desc: "Integrating intelligent agents into workflows to redefine the possible.",
+    //   projects: "5+ PROJECTS",
+    //   color: "bg-cyan-vivid"
+    // },
   ];
 
   return (
@@ -59,7 +59,7 @@ export default function Specialization() {
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {data.map((item, i) => (
             <motion.div
               key={item.id}

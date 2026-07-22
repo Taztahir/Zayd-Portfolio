@@ -1,14 +1,14 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Github, Monitor, X, Minus, Square } from "lucide-react";
-import CeddrInfa from "./assets/CeddrImage.png";
-// import AdavestudioImage from "./assets/AdaveStudio.png";
-import ClipfyImage1 from "./assets/Clipfy1.png";
-import SparkcodeImage from "./assets/Sparkcode.png";
-import FootflexImage from "./assets/FootFlex.png";
-import TechondemandImage from "./assets/TechOnDemand.png";
-import FormleeImage from "./assets/Formlee.png";
-import PaysmallImage from "./assets/Paysmall.png";
+import CeddrInfa from "./assets/CeddrImage.webp";
+// import AdavestudioImage from "./assets/AdaveStudio.webp";
+import ClipfyImage1 from "./assets/Clipfy1.webp";
+import SparkcodeImage from "./assets/Sparkcode.webp";
+import FootflexImage from "./assets/FootFlex.webp";
+import TechondemandImage from "./assets/TechOnDemand.webp";
+import FormleeImage from "./assets/Formlee.webp";
+import PaysmallImage from "./assets/Paysmall.webp";
 
 const WindowHeader = ({ title, color = "bg-black" }) => (
   <div className={`${color} p-2 border-b-[3px] border-black flex justify-between items-center`}>
@@ -36,7 +36,7 @@ const ProjectCard = ({ image, category, title, description, tags, links, color =
 
       <div className="p-4 flex-1 flex flex-col">
         <div className="border-[3px] border-black mb-4 overflow-hidden aspect-video bg-gray-100">
-          <img src={image} alt={title} className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+          <img src={image} alt={title} loading="lazy" decoding="async" className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
         </div>
 
         <h3 className="text-3xl font-black uppercase mb-2 tracking-tighter">{title}</h3>
