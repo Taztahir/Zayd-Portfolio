@@ -78,7 +78,7 @@ const About = () => {
                 BUILDING <br /> <span className="bg-white text-black px-2 shadow-[5px_5px_0px_0px_#3AEE1E] md:shadow-[8px_8px_0px_0px_#3AEE1E]">DIGITAL</span> <br /> REVOLUTIONS
               </h2>
               <p className="text-lg md:text-2xl font-bold leading-relaxed mb-12">
-                Nearly 2 years of pushing boundaries as a Full Stack Developer.
+                Nearly 2 years of pushing boundaries as a Frontend Developer.
                 I've worked with startups, agencies, and visionaries to burn down the boring and build the brave.
               </p>
             </div>
@@ -99,7 +99,7 @@ const About = () => {
             className="brutal-card p-0 bg-white overflow-hidden flex flex-col"
           >
             <div className="p-6 md:p-10 border-b-[3px] border-black bg-cyan-vivid">
-              <h3 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tighter">Full Stack Mastery</h3>
+              <h3 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tighter">Frontend Developer Mastery</h3>
               <p className="text-lg md:text-xl font-bold mt-4 leading-relaxed">
                 I bridge the gap between complex logic and stunning aesthetics.
                 Every pixel has a purpose, every line of code is a statement.

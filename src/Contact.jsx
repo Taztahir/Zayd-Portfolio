@@ -95,7 +95,7 @@ const ContactSection = () => {
           {/* Right Side - Info */}
           <div className="flex flex-col gap-8">
             <div className="text-3xl font-black uppercase leading-tight mb-4">
-              "Available for <span className="bg-accent px-2">world-changing</span> full stack projects."
+              "Available for <span className="bg-accent px-2">world-changing</span> frontend projects."
             </div>
 
             <div className="grid grid-cols-1 gap-6">

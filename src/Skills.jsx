@@ -43,7 +43,7 @@ const SkillsSection = () => {
               My <br /> <span className="text-white bg-black px-2 md:px-4 shadow-[5px_5px_0px_0px_#3AEE1E] md:shadow-[8px_8px_0px_0px_#3AEE1E]">Arsenal</span>
             </motion.h2>
             <p className="text-xl md:text-2xl font-bold leading-relaxed">
-              A Full Stack toolkit designed to build robust, scalable, and visually clashing digital products.
+              A Frontend toolkit designed to build robust, scalable, and visually clashing digital products.
             </p>
           </div>
 
@@ -53,7 +53,7 @@ const SkillsSection = () => {
             transition={{ duration: 4, repeat: Infinity }}
           >
             <div className="text-4xl font-black text-white uppercase tracking-tighter">
-              Full Stack <br /> Mastery
+              Frontend <br /> Mastery
             </div>
           </motion.div>
         </div>
@@ -66,7 +66,7 @@ const SkillsSection = () => {
             transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
           >
             {[...skills, ...skills].map((s, i) => (
-              <div key={i} className="flex items-center gap-4 px-8 py-4 border-[3px] border-black bg-primary font-black uppercase text-2xl shadow-brutal">
+              <div key={i} className="flex items-center gap-4 px-10 justify-center py-4 border-[3px] border-black bg-primary font-black uppercase text-2xl shadow-brutal">
                 <img src={s.icon} className="w-8 h-8" alt="" />
                 {s.name}
               </div>

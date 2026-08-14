@@ -142,7 +142,7 @@ export default function RecentProjects() {
             animate={{ rotate: [-3, 3, -3] }}
             transition={{ duration: 5, repeat: Infinity }}
           >
-            <div className="font-black text-xl uppercase">Full Stack Proof</div>
+            <div className="font-black text-xl uppercase">Frontend Proof</div>
           </motion.div>
         </div>
 
