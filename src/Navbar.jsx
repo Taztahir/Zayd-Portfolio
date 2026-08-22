@@ -67,7 +67,7 @@ const Navbar = () => {
                     ))}
                     <li>
                         <motion.a
-                            href="/Zayd_Tahir_Frontend_Developer_CV.pdf"
+                            href="/Zayd_Tahir_CV.pdf"
                             download
                             whileHover={{ scale: 1.05, rotate: 2 }}
                             className="flex items-center space-x-2 bg-accent px-6 py-2 border-[3px] border-black shadow-brutal font-black uppercase ml-4"

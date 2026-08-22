@@ -38,10 +38,10 @@ export default function Header() {
         >
             {/* Background Decorations */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <FloatingShape color="bg-primary" size="w-12 h-12 md:w-16 md:h-16" top="15%" left="5%" delay={0} rotate={12} />
-                <FloatingShape color="bg-secondary" size="w-16 h-16 md:w-24 md:h-24 rounded-full" top="65%" left="8%" delay={1} rotate={0} />
-                <FloatingShape color="bg-accent" size="w-14 h-14 md:w-20 md:h-20" top="20%" left="85%" delay={2} rotate={-15} />
-                <FloatingShape color="bg-cyan-vivid" size="w-10 h-10 md:w-12 md:h-12 rotate-45" top="75%" left="90%" delay={1.5} rotate={45} />
+                {/* <FloatingShape color="bg-primary" size="w-12 h-12 md:w-16 md:h-16" top="15%" left="5%" delay={0} rotate={12} /> */}
+                {/* <FloatingShape color="bg-secondary" size="w-16 h-16 md:w-24 md:h-24 rounded-full" top="65%" left="8%" delay={1} rotate={0} /> */}
+                {/* <FloatingShape color="bg-accent" size="w-14 h-14 md:w-20 md:h-20" top="20%" left="85%" delay={2} rotate={-15} /> */}
+                {/* <FloatingShape color="bg-cyan-vivid" size="w-10 h-10 md:w-12 md:h-12 rotate-45" top="75%" left="90%" delay={1.5} rotate={45} /> */}
             </div>
 
             <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
@@ -117,13 +117,13 @@ export default function Header() {
                     </div>
 
                     {/* Floating decoration in the image area */}
-                    <motion.div
+                    {/* <motion.div
                         className="absolute -top-10 -right-10 bg-cyan-vivid p-6 border-[3px] border-black shadow-brutal transform rotate-12 z-20"
                         animate={{ rotate: [12, 15, 12], scale: [1, 1.1, 1] }}
                         transition={{ duration: 3, repeat: Infinity }}
                     >
                         <div className="font-black text-2xl uppercase">100% Bold</div>
-                    </motion.div>
+                    </motion.div> */}
                 </motion.div>
             </div>
         </section>
