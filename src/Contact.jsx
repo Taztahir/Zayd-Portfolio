@@ -111,7 +111,7 @@ const ContactSection = () => {
                   { icon: FaTwitter, url: "https://x.com/taz1393177", color: "bg-cyan-vivid" },
                   { icon: FaGithub, url: "https://github.com/Taztahir", color: "bg-white" },
                   { icon: FaWhatsapp, url: "https://wa.me/2349060720810", color: "bg-accent" },
-                  { icon: FaLinkedin, url: "https://www.linkedin.com/in/zaid-tahir-1376073a8?utm_source=share_via&utm_content=profile&utm_medium=member_android", color: "bg-primary" }
+                  { icon: FaLinkedin, url: "https://www.linkedin.com/in/zayd-tahir-1376073a8/", color: "bg-primary" }
                 ].map((social, i) => (
                   <motion.a
                     key={i}
