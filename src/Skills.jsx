@@ -7,13 +7,19 @@ const skills = [
   { name: "CSS", color: "bg-secondary", icon: "https://cdn.simpleicons.org/css" },
   { name: "JavaScript", color: "bg-accent", icon: "https://cdn.simpleicons.org/javascript" },
   { name: "React", color: "bg-primary", icon: "https://cdn.simpleicons.org/react" },
-  { name: "Django", color: "bg-secondary", icon: "https://cdn.simpleicons.org/django" },
-  { name: "Python", color: "bg-accent", icon: "https://cdn.simpleicons.org/python" },
-  { name: "TypeScript", color: "bg-cyan-vivid", icon: "https://cdn.simpleicons.org/typescript" },
-  { name: "NodeJs", color: "bg-primary", icon: "https://cdn.simpleicons.org/node.js" },
-  { name: "Firebase", color: "bg-secondary", icon: "https://cdn.simpleicons.org/firebase" },
-  { name: "Github", color: "bg-accent", icon: "https://cdn.simpleicons.org/github" },
-  { name: "Vercel", color: "bg-cyan-vivid", icon: "https://cdn.simpleicons.org/vercel" },
+  { name: "Next.js", color: "bg-secondary", icon: "https://cdn.simpleicons.org/nextdotjs" },
+  { name: "Three.js", color: "bg-accent", icon: "https://cdn.simpleicons.org/threedotjs" },
+  { name: "Django", color: "bg-cyan-vivid", icon: "https://cdn.simpleicons.org/django" },
+  { name: "Python", color: "bg-primary", icon: "https://cdn.simpleicons.org/python" },
+  { name: "TypeScript", color: "bg-secondary", icon: "https://cdn.simpleicons.org/typescript" },
+  { name: "NodeJs", color: "bg-accent", icon: "https://cdn.simpleicons.org/node.js" },
+  { name: "Supabase", color: "bg-cyan-vivid", icon: "https://cdn.simpleicons.org/supabase" },
+  { name: "Firebase", color: "bg-primary", icon: "https://cdn.simpleicons.org/firebase" },
+  { name: "Github", color: "bg-secondary", icon: "https://cdn.simpleicons.org/github" },
+  { name: "Vercel", color: "bg-accent", icon: "https://cdn.simpleicons.org/vercel" },
+  { name: "WordPress", color: "bg-cyan-vivid", icon: "https://cdn.simpleicons.org/wordpress" },
+  { name: "ReactNative", color: "bg-primary", icon: "https://cdn.simpleicons.org/react" },
+  { name: "MongoDB", color: "bg-secondary", icon: "https://cdn.simpleicons.org/mongodb" },
 ];
 
 const SkillSticker = ({ skill, index }) => (
@@ -43,7 +49,7 @@ const SkillsSection = () => {
               My <br /> <span className="text-white bg-black px-2 md:px-4 shadow-[5px_5px_0px_0px_#3AEE1E] md:shadow-[8px_8px_0px_0px_#3AEE1E]">Arsenal</span>
             </motion.h2>
             <p className="text-xl md:text-2xl font-bold leading-relaxed">
-              A Frontend toolkit designed to build robust, scalable, and visually clashing digital products.
+              A Fullstack toolkit designed to build robust, scalable, and visually clashing digital products.
             </p>
           </div>
 
@@ -53,7 +59,7 @@ const SkillsSection = () => {
             transition={{ duration: 4, repeat: Infinity }}
           >
             <div className="text-4xl font-black text-white uppercase tracking-tighter">
-              Frontend <br /> Mastery
+              Fullstack <br /> Mastery
             </div>
           </motion.div>
         </div>

@@ -60,14 +60,14 @@ export default function Preloader({ onDone }) {
     <div className={`preloader-overlay${leaving ? ' preloader-leaving' : ''}`}>
       <div className="preloader-grid" />
 
-      <span className="preloader-corner preloader-corner--tl" style={{ borderColor: accent }} />
+      {/* <span className="preloader-corner preloader-corner--tl" style={{ borderColor: accent }} />
       <span className="preloader-corner preloader-corner--tr" style={{ borderColor: accent }} />
       <span className="preloader-corner preloader-corner--bl" style={{ borderColor: accent }} />
-      <span className="preloader-corner preloader-corner--br" style={{ borderColor: accent }} />
+      <span className="preloader-corner preloader-corner--br" style={{ borderColor: accent }} /> */}
 
-      <div className="preloader-lang-code" style={{ background: accent }}>
+      {/* <div className="preloader-lang-code" style={{ background: accent }}>
         {current.code}
-      </div>
+      </div> */}
 
       <div className="preloader-center">
         <p className={`preloader-greeting preloader-greeting--${phase}`} key={index}>

@@ -13,7 +13,7 @@ function Footer() {
                 >
                     {[...Array(10)].map((_, i) => (
                         <span key={i} className="text-black font-black uppercase text-2xl tracking-tighter">
-                            ZAYD.DEV ★ FRONTEND DEVELOPER ★ CRAFTING THE FUTURE ★
+                            ZAYD.DEV ★ FULLSTACK DEVELOPER ★ CRAFTING THE FUTURE ★
                         </span>
                     ))}
                 </motion.div>

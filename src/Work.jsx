@@ -10,7 +10,7 @@ const sections = [
     items: [
       {
         role: "Dervac Hub",
-        position: "Frontend Development",
+        position: "Fullstack Development",
         date: "July 2023 - December 2023",
       },
       {
@@ -37,12 +37,12 @@ const sections = [
       },
       {
         role: "Yabatech",
-        position: "Frontend Tutor",
+        position: "Fullstack Tutor",
         date: "June 2025 - August 2025",
       },
       {
         role: "Dervac Hub",
-        position: "Frontend Tutor & Developer",
+        position: "Fullstack Tutor & Developer",
         date: "June 2025 - August 2025",
       },
       {

@@ -1,14 +1,14 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Github, Monitor, X, Minus, Square } from "lucide-react";
-import CeddrInfa from "./assets/CeddrImage.webp";
+import CeddrInfa from "./assets/CeddrImage.png";
 // import AdavestudioImage from "./assets/AdaveStudio.webp";
-import ClipfyImage1 from "./assets/Clipfy1.webp";
-import SparkcodeImage from "./assets/Sparkcode.webp";
-import FootflexImage from "./assets/FootFlex.webp";
-import TechondemandImage from "./assets/TechOnDemand.webp";
-import FormleeImage from "./assets/Formlee.webp";
-import PaysmallImage from "./assets/Paysmall.webp";
+import ClipfyImage1 from "./assets/Clipfy1.png";
+import SparkcodeImage from "./assets/Sparkcode.png";
+import FootflexImage from "./assets/FootFlex.png";
+import TechondemandImage from "./assets/TechOnDemand.png";
+import FormleeImage from "./assets/Formlee.png";
+import OnduwaImage from "./assets/onduwa.png";
 
 const WindowHeader = ({ title, color = "bg-black" }) => (
   <div className={`${color} p-2 border-b-[3px] border-black flex justify-between items-center`}>
@@ -77,12 +77,12 @@ export default function RecentProjects() {
       color: "bg-secondary"
     },
     {
-      image: PaysmallImage,
-      category: "Nomba Hackathon",
-      title: "PaySmall",
-      description: "A high-performance educational platform for modern developers. Clean architecture and seamless UX.",
-      tags: ["NextJs", "Nomba API", "Tailwind", "Shadcn"],
-      links: "https://pay-small.vercel.app/",
+      image: OnduwaImage,
+      category: "E-Commerce",
+      title: "Onduwa",
+      description: "A modern supermarket and grocery e-commerce platform offering seamless product discovery, fast order processing, and express delivery.",
+      tags: ["React", "Tailwind", "Django", "Zustand"],
+      links: "https://onduwa-frontend.vercel.app/",
       color: "bg-yellow-500"
     },
     {
@@ -142,7 +142,7 @@ export default function RecentProjects() {
             animate={{ rotate: [-3, 3, -3] }}
             transition={{ duration: 5, repeat: Infinity }}
           >
-            <div className="font-black text-xl uppercase">Frontend Proof</div>
+            <div className="font-black text-xl uppercase">Fullstack Proof</div>
           </motion.div>
         </div>
 

@@ -55,7 +55,7 @@ export default function Header() {
                         animate={{ rotate: [-2, 2, -2] }}
                         transition={{ duration: 4, repeat: Infinity }}
                     >
-                        Frontend Developer & Tutor
+                        Fullstack Developer & Tutor
                     </motion.div>
 
                     <h1 className="text-4xl sm:text-5xl md:text-7xl font-black uppercase leading-none mb-8 break-words">
