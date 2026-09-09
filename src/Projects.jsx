@@ -1,14 +1,14 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Github, Monitor, X, Minus, Square } from "lucide-react";
-import CeddrInfa from "./assets/CeddrImage.png";
+import CeddrInfa from "./assets/CeddrImage.webp";
 // import AdavestudioImage from "./assets/AdaveStudio.webp";
-import ClipfyImage1 from "./assets/Clipfy1.png";
-import SparkcodeImage from "./assets/Sparkcode.png";
-import FootflexImage from "./assets/FootFlex.png";
-import TechondemandImage from "./assets/TechOnDemand.png";
-import FormleeImage from "./assets/Formlee.png";
-import OnduwaImage from "./assets/onduwa.png";
+import ClipfyImage1 from "./assets/Clipfy1.webp";
+import SparkcodeImage from "./assets/Sparkcode.webp";
+import FootflexImage from "./assets/FootFlex.webp";
+import TechondemandImage from "./assets/TechOnDemand.webp";
+import FormleeImage from "./assets/Formlee.webp";
+import OnduwaImage from "./assets/onduwa.webp";
 
 const WindowHeader = ({ title, color = "bg-black" }) => (
   <div className={`${color} p-2 border-b-[3px] border-black flex justify-between items-center`}>

@@ -15,7 +15,15 @@ const ScrollUpButton = () => {
   }, []);
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (window.__lenis) {
+      // ease-in cubic: starts slow, finishes fast
+      window.__lenis.scrollTo(0, {
+        duration: 1.6,
+        easing: (t) => t * t * t,
+      });
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
   return (

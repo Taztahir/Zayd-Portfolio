@@ -27,13 +27,13 @@
 
 @layer base {
 
-  html,
-  body {
+  html {
     @apply overflow-x-hidden max-w-full;
+    scroll-behavior: smooth;
   }
 
   body {
-    @apply bg-brutal-white text-brutal-black font-sora selection:bg-primary selection:text-black;
+    @apply overflow-x-hidden max-w-full bg-brutal-white text-brutal-black font-sora selection:bg-primary selection:text-black;
   }
 
   h1,

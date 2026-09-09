@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Twitter, Linkedin, Github, ArrowRight } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import Profile from "./assets/Zayd Picture.png";
+import Profile from "./assets/Zayd Picture.webp";
 
 const FloatingShape = ({ color, size, top, left, delay, rotate }) => (
     <motion.div

@@ -24,6 +24,18 @@ const Navbar = () => {
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
 
+    /** Scroll to a section ID using Lenis when available, else native */
+    const scrollTo = (e, id) => {
+        e.preventDefault();
+        const target = document.getElementById(id);
+        if (!target) return;
+        if (window.__lenis) {
+            window.__lenis.scrollTo(target, { offset: -80, duration: 1.4 });
+        } else {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    };
+
     const navItems = [
         { id: "hero", label: "Home" },
         { id: "about", label: "About" },
@@ -55,6 +67,7 @@ const Navbar = () => {
                         <li key={item.id}>
                             <motion.a
                                 href={`#${item.id}`}
+                                onClick={(e) => scrollTo(e, item.id)}
                                 whileHover={{ y: -2, x: -2, shadow: "4px 4px 0px 0px black" }}
                                 className={`px-4 py-2 font-bold uppercase border-[3px] transition-all ${activeSection === item.id
                                     ? "bg-secondary text-white border-black shadow-brutal"
@@ -102,7 +115,7 @@ const Navbar = () => {
                                 <li key={item.id}>
                                     <a
                                         href={`#${item.id}`}
-                                        onClick={() => setIsOpen(false)}
+                                        onClick={(e) => { scrollTo(e, item.id); setIsOpen(false); }}
                                         className={`block p-4 border-[3px] border-black font-black uppercase text-center transition-all ${activeSection === item.id
                                             ? "bg-primary shadow-brutal"
                                             : "bg-white hover:bg-cyan-vivid hover:shadow-brutal"

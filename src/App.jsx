@@ -11,9 +11,11 @@ import Footer from './Footer';
 import ScrollUpButton from './ScrollUpButton';
 import Navbar from './Navbar';
 import Preloader from './Preloader';
+import { useSmoothScroll } from './useSmoothScroll';
 
 function App() {
   const [preloaderDone, setPreloaderDone] = useState(false);
+  useSmoothScroll();
 
   return (
     <>
