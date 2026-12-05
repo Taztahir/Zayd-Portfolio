@@ -5,7 +5,7 @@ import AboutImage from "./assets/about-1.webp";
 
 const statsData = [
   { icon: <Trophy size={40} />, value: 100, suffix: "%", label: "Achievements", color: "bg-primary" },
-  { icon: <Briefcase size={40} />, value: 2, suffix: "+", label: "Experience", color: "bg-secondary" },
+  { icon: <Briefcase size={40} />, value: 3, suffix: "+", label: "Experience", color: "bg-secondary" },
   { icon: <Grid size={40} />, value: 100, suffix: "+", label: "Clients", color: "bg-accent" },
   { icon: <Crown size={40} />, value: 100, suffix: "+", label: "Projects", color: "bg-cyan-vivid" },
 ];
@@ -78,7 +78,7 @@ const About = () => {
                 BUILDING <br /> <span className="bg-white text-black px-2 shadow-[5px_5px_0px_0px_#3AEE1E] md:shadow-[8px_8px_0px_0px_#3AEE1E]">DIGITAL</span> <br /> REVOLUTIONS
               </h2>
               <p className="text-lg md:text-2xl font-bold leading-relaxed mb-12">
-                Nearly 2 years of pushing boundaries as a Fullstack Developer.
+                3+ years of pushing boundaries as a Fullstack Developer.
                 I've worked with startups, agencies, and visionaries to burn down the boring and build the brave.
               </p>
             </div>
