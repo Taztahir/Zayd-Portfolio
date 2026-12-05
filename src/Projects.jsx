@@ -12,6 +12,8 @@ import LucemMaritimeImage from "./assets/LucemMaritime.webp";
 import ZedProjectImage from "./assets/ZedProject.webp";
 import AstonAutoStoreImage from "./assets/AstonAutoStore.webp";
 import GravityLabNgImage from "./assets/GravityLabNg.webp";
+import IGSLImage from "./assets/IGSL.webp";
+import RYDAImage from "./assets/RYDA.webp";
 
 const MotionArticle = motion.article;
 const MotionH2 = motion.h2;
@@ -430,6 +432,50 @@ export default function RecentProjects() {
       tags: ["React", "TypeScript", "TailwindCSS"],
       links: "https://ceddrinfra.com/",
       color: "bg-primary",
+    },
+    {
+      image: IGSLImage,
+      category: "Systems & GovTech",
+      filterGroup: "platforms",
+      title: "IGSL",
+      role: "Fullstack Developer",
+      year: "2026",
+      description:
+        "Inspired Global Systems Limited — technology-enabled infrastructure, geospatial systems, data platforms, and complex programme delivery.",
+      challenge:
+        "Communicating large-scale government, institutional, and enterprise systems engineering in an accessible, modern digital experience.",
+      solution:
+        "Built a high-impact corporate platform organizing IGSL's solutions, geospatial infrastructure, ventures, and delivery track record.",
+      highlights: [
+        "Structured showcase for Solutions, Platforms, Ventures, and Insights",
+        "High-contrast editorial hierarchy tailored for institutional partners",
+        "Responsive, performance-optimized React and Tailwind architecture",
+      ],
+      tags: ["React", "Tailwind", "Enterprise"],
+      links: "https://igsl-limited.vercel.app/",
+      color: "bg-secondary",
+    },
+    {
+      image: RYDAImage,
+      category: "Campus Mobility",
+      filterGroup: "saas",
+      title: "RYDA",
+      role: "Frontend Developer",
+      year: "2026",
+      description:
+        "Campus transit and bicycle mobility platform built for university grounds in Lagos, making daily student commutes faster and accessible.",
+      challenge:
+        "Students on large university campuses face long walks and stressful transit; RYDA needed an energetic web launch to drive app and fleet adoption.",
+      solution:
+        "Designed a bold, motion-driven landing experience highlighting the bike fleet, how-it-works flow, and direct app onboarding.",
+      highlights: [
+        "Visual-first storytelling showcasing campus transit and bike fleet",
+        "Clear step-by-step onboarding and app download CTAs",
+        "Mobile-first responsive layout built with React and Tailwind",
+      ],
+      tags: ["React", "Tailwind", "Mobility"],
+      links: "https://ryda-app.vercel.app/",
+      color: "bg-accent",
     },
     {
       image: FormleeImage,
