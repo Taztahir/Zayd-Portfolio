@@ -11,6 +11,7 @@ import OnduwaImage from "./assets/onduwa.webp";
 import LucemMaritimeImage from "./assets/LucemMaritime.webp";
 import ZedProjectImage from "./assets/ZedProject.webp";
 import AstonAutoStoreImage from "./assets/AstonAutoStore.webp";
+import GravityLabNgImage from "./assets/GravityLabNg.webp";
 
 const MotionArticle = motion.article;
 const MotionH2 = motion.h2;
@@ -342,6 +343,28 @@ export default function RecentProjects() {
   const prefersReducedMotion = useReducedMotion();
 
   const projects = [
+    {
+      image: GravityLabNgImage,
+      category: "Tech Agency",
+      filterGroup: "platforms",
+      title: "GravityLabNg",
+      role: "Fullstack Developer",
+      year: "2026",
+      description:
+        "Digital agency and technology company building custom products, enterprise digital solutions, and tech academy programs.",
+      challenge:
+        "Showcasing three distinct pillars—product engineering, digital transformation, and tech education—in one cohesive agency presence.",
+      solution:
+        "Crafted a crisp, modern agency site with clear navigation across Products, Education Technology, and Academy offerings.",
+      highlights: [
+        "Unified presentation for products, agency solutions, and academy",
+        "Clear conversion paths (Build, Digitise, Learn with us)",
+        "Fast, responsive layout with modern typography",
+      ],
+      tags: ["React", "Tailwind", "Agency"],
+      links: "https://gravitylab.com.ng/",
+      color: "bg-accent",
+    },
     {
       image: LucemMaritimeImage,
       category: "Maritime & Energy",
