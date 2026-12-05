@@ -1,24 +1,56 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { FaTwitter, FaLinkedin, FaGithub, FaWhatsapp } from "react-icons/fa";
-import { Send, MapPin, Mail, Phone } from "lucide-react";
+import { Send, MapPin, Mail, Phone, Copy } from "lucide-react";
+import { useToast } from "./ToastContext";
 
-const InfoItem = ({ icon: Icon, label, value }) => (
-  <motion.div
-    whileHover={{ x: 10 }}
-    className="flex items-center gap-4 p-4 border-[3px] border-black bg-white shadow-brutal"
-  >
-    <div className="bg-primary p-3 border-[2px] border-black">
-      <Icon size={24} />
-    </div>
-    <div>
-      <p className="text-xs font-black uppercase text-gray-500">{label}</p>
-      <p className="text-xl font-black uppercase">{value}</p>
-    </div>
-  </motion.div>
-);
+const MotionDiv = motion.div;
+
+const InfoItem = ({ icon, label, value, onCopy }) => {
+  const content = (
+    <>
+      <div className="bg-primary p-3 border-[2px] border-brutal-black shrink-0">
+        {icon}
+      </div>
+      <div className="min-w-0 flex-1 text-left">
+        <p className="text-xs font-black uppercase text-brutal-black/60">{label}</p>
+        <p className="text-base sm:text-xl font-black uppercase break-all">{value}</p>
+      </div>
+      {onCopy && (
+        <span className="p-2 border-[2px] border-brutal-black bg-brutal-white group-hover:bg-accent transition-colors shrink-0">
+          <Copy size={16} aria-hidden="true" />
+        </span>
+      )}
+    </>
+  );
+
+  if (onCopy) {
+    return (
+      <button
+        type="button"
+        onClick={onCopy}
+        aria-label={`Copy ${label}: ${value}`}
+        className="group w-full flex items-center gap-4 p-4 border-[3px] border-brutal-black bg-brutal-white shadow-brutal hover:translate-x-2 transition-transform motion-reduce:transition-none motion-reduce:transform-none cursor-pointer"
+      >
+        {content}
+      </button>
+    );
+  }
+
+  return (
+    <MotionDiv
+      whileHover={{ x: 10 }}
+      className="flex items-center gap-4 p-4 border-[3px] border-brutal-black bg-brutal-white shadow-brutal"
+    >
+      {content}
+    </MotionDiv>
+  );
+};
 
 const ContactSection = () => {
+  const { copyToClipboard } = useToast();
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <section id="contact" className="py-24 bg-white border-b-[3px] border-black">
       <div className="max-w-7xl mx-auto px-6">
@@ -99,9 +131,19 @@ const ContactSection = () => {
             </div>
 
             <div className="grid grid-cols-1 gap-6">
-              <InfoItem icon={Phone} label="Call Me" value="+234 906 0720 810" />
-              <InfoItem icon={Mail} label="Email Me" value="taztaz162004@gmail.com" />
-              <InfoItem icon={MapPin} label="Location" value="Lagos, Nigeria" />
+              <InfoItem
+                icon={<Phone size={24} aria-hidden="true" />}
+                label="Call Me (Click to Copy)"
+                value="+234 906 0720 810"
+                onCopy={() => copyToClipboard("+234 906 0720 810", "Phone number copied!")}
+              />
+              <InfoItem
+                icon={<Mail size={24} aria-hidden="true" />}
+                label="Email Me (Click to Copy)"
+                value="taztaz162004@gmail.com"
+                onCopy={() => copyToClipboard("taztaz162004@gmail.com", "Email copied to clipboard!")}
+              />
+              <InfoItem icon={<MapPin size={24} aria-hidden="true" />} label="Location" value="Lagos, Nigeria" />
             </div>
 
             <div className="mt-8">
@@ -129,8 +171,8 @@ const ContactSection = () => {
             {/* Fun Decoration */}
             <motion.div
               className="mt-auto hidden lg:block bg-secondary p-8 border-[3px] border-black shadow-brutal rotate-3"
-              animate={{ rotate: [3, -3, 3] }}
-              transition={{ duration: 6, repeat: Infinity }}
+              animate={prefersReducedMotion ? undefined : { rotate: [3, -3, 3] }}
+              transition={prefersReducedMotion ? undefined : { duration: 6, repeat: Infinity }}
             >
               <div className="text-4xl font-black text-white uppercase italic">
                 Let's Make <br /> History.

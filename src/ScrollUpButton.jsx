@@ -36,7 +36,7 @@ const ScrollUpButton = () => {
           whileHover={{ scale: 1.1, y: -5 }}
           whileTap={{ scale: 0.9 }}
           onClick={scrollToTop}
-          className="fixed bottom-10 right-10 p-4 bg-primary border-[3px] border-black shadow-brutal z-[100]"
+          className="fixed bottom-10 right-10 p-4 bg-primary border-[3px] border-black shadow-brutal z-30"
         >
           <ArrowUp size={24} className="text-black font-black" />
         </motion.button>

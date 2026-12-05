@@ -12,13 +12,15 @@ import ScrollUpButton from './ScrollUpButton';
 import Navbar from './Navbar';
 import Preloader from './Preloader';
 import { useSmoothScroll } from './useSmoothScroll';
+import { ToastProvider } from './ToastProvider';
+import ThemeSwitcher from './ThemeSwitcher';
 
 function App() {
   const [preloaderDone, setPreloaderDone] = useState(false);
   useSmoothScroll();
 
   return (
-    <>
+    <ToastProvider>
       {!preloaderDone && (
         <Preloader onDone={() => setPreloaderDone(true)} />
       )}
@@ -32,9 +34,10 @@ function App() {
         <Work />
         <Contact />
         <Footer />
+        <ThemeSwitcher />
         <ScrollUpButton />
       </div>
-    </>
+    </ToastProvider>
   );
 }
 

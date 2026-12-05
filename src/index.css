@@ -25,6 +25,20 @@
   --brutal-shadow-hover: 2px 2px 0px 0px black;
 }
 
+:root[data-theme="cyber-mint"] {
+  --color-primary: #00F5D4;
+  --color-secondary: #7B2CBF;
+  --color-accent: #FEE440;
+  --color-cyan-vivid: #00BBF9;
+}
+
+:root[data-theme="solar-coral"] {
+  --color-primary: #FF5400;
+  --color-secondary: #3A0CA3;
+  --color-accent: #CCFF00;
+  --color-cyan-vivid: #4CC9F0;
+}
+
 @layer base {
 
   html {
