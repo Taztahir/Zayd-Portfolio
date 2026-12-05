@@ -270,7 +270,7 @@ const Navbar = () => {
 
                     <div className="grid grid-cols-2 gap-4">
                       <a
-                        href="/Zayd_Tahir_CV.pdf"
+                        href="/Zayd-Tahir-CV.pdf"
                         download
                         className="flex items-center justify-center gap-2 bg-accent text-brutal-black px-4 py-3 border-[3px] border-brutal-black shadow-brutal hover:shadow-brutal-hover hover:translate-x-[2px] hover:translate-y-[2px] transition-all motion-reduce:transition-none motion-reduce:transform-none font-black uppercase text-xs sm:text-sm"
                       >
