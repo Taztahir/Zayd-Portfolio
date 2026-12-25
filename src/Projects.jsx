@@ -319,25 +319,25 @@ const FILTER_GROUPS = [
 ];
 
 const FEATURED_PROJECT = {
-  image: ZedProjectImage,
-  category: "Youth Platform",
-  title: "Zed Project",
-  role: "Fullstack Lead",
+  image: GroveImage,
+  category: "Social Gifting",
+  title: "Grove",
+  role: "Fullstack Developer",
   year: "2026",
   description:
-    "An all-in-one digital platform for Nigerian youth featuring civil guides, skill acquisition, safe trading, and daily rewards.",
+    "Social gifting platform where friends and family send monetary gifts and personal wishes that hang as ornaments on an interactive tree.",
   challenge:
-    "Nigerian youth often navigate fragmented portals for civic processes, skill learning, and peer-to-peer commerce on low-bandwidth mobile connections.",
+    "Making online gifting feel personal, celebratory, and shareable rather than a plain bank transfer.",
   solution:
-    "Built a unified, fast-loading web platform combining step-by-step civic guides, structured skill tracks, safe trading workflows, and daily $ZED reward tracking.",
+    "Built an interactive tree-planting and ornament gifting experience with custom tree links, leaderboards, and seamless payment flows.",
   highlights: [
-    "Unified civic guides, skill hub, and marketplace in one dashboard",
-    "Optimized for low-data mobile performance and offline-friendly flows",
-    "Clean onboarding with active session and tier tracking",
+    "Custom shareable tree links (grove.gifts/yourname)",
+    "Interactive ornament wishes and live tree previews",
+    "Leaderboard, pricing tiers, and secure payment flows",
   ],
   tags: ["Next.js", "Tailwind", "Fullstack"],
-  links: "https://www.zedproject.ng/",
-  color: "bg-cyan-vivid",
+  links: "https://www.grove.ng/",
+  color: "bg-accent",
 };
 
 export default function RecentProjects() {
@@ -347,26 +347,26 @@ export default function RecentProjects() {
 
   const projects = [
     {
-      image: GroveImage,
-      category: "Social Gifting",
-      filterGroup: "saas",
-      title: "Grove",
-      role: "Fullstack Developer",
+      image: ZedProjectImage,
+      category: "Youth Platform",
+      filterGroup: "platforms",
+      title: "Zed Project",
+      role: "Fullstack Lead",
       year: "2026",
       description:
-        "Social gifting platform where friends and family send monetary gifts and personal wishes that hang as ornaments on an interactive tree.",
+        "An all-in-one digital platform for Nigerian youth featuring civil guides, skill acquisition, safe trading, and daily rewards.",
       challenge:
-        "Making online gifting feel personal, celebratory, and shareable rather than a plain bank transfer.",
+        "Nigerian youth often navigate fragmented portals for civic processes, skill learning, and peer-to-peer commerce on low-bandwidth mobile connections.",
       solution:
-        "Built an interactive tree-planting and ornament gifting experience with custom tree links, leaderboards, and seamless payment flows.",
+        "Built a unified, fast-loading web platform combining step-by-step civic guides, structured skill tracks, safe trading workflows, and daily $ZED reward tracking.",
       highlights: [
-        "Custom shareable tree links (grove.gifts/yourname)",
-        "Interactive ornament wishes and live tree previews",
-        "Leaderboard, pricing tiers, and secure payment flows",
+        "Unified civic guides, skill hub, and marketplace in one dashboard",
+        "Optimized for low-data mobile performance and offline-friendly flows",
+        "Clean onboarding with active session and tier tracking",
       ],
       tags: ["Next.js", "Tailwind", "Fullstack"],
-      links: "https://www.grove.ng/",
-      color: "bg-accent",
+      links: "https://www.zedproject.ng/",
+      color: "bg-cyan-vivid",
     },
     {
       image: GravityLabNgImage,
@@ -673,7 +673,7 @@ export default function RecentProjects() {
 
         {/* Featured Project */}
         <MotionArticle
-          aria-label="Featured project: Zed Project"
+          aria-label="Featured project: Grove"
           className="border-[4px] border-brutal-black shadow-brutal-lg mb-16 bg-brutal-white overflow-hidden flex flex-col lg:flex-row"
           initial={prefersReducedMotion ? false : { scale: 0.96, opacity: 0 }}
           whileInView={prefersReducedMotion ? undefined : { scale: 1, opacity: 1 }}
@@ -684,13 +684,13 @@ export default function RecentProjects() {
               Featured // {FEATURED_PROJECT.category}
             </div>
             <h3 className="text-3xl sm:text-5xl font-black uppercase tracking-tighter mb-6 text-brutal-black">
-              ZED <br /> PROJECT
+              GROVE
             </h3>
             <p className="text-lg md:text-xl font-medium mb-8 leading-relaxed text-brutal-black">
               {FEATURED_PROJECT.description}
             </p>
 
-            <ul className="flex flex-wrap gap-2 mb-8" aria-label="Zed Project technologies">
+            <ul className="flex flex-wrap gap-2 mb-8" aria-label="Grove technologies">
               {FEATURED_PROJECT.tags.map((tag) => (
                 <li
                   key={tag}
@@ -735,12 +735,12 @@ export default function RecentProjects() {
             <button
               type="button"
               onClick={() => setSelectedProject(FEATURED_PROJECT)}
-              aria-label="Open Zed Project case study"
+              aria-label="Open Grove case study"
               className="w-full aspect-[16/10] border-[3px] border-brutal-black shadow-brutal overflow-hidden bg-brutal-white cursor-pointer block"
             >
               <img
                 src={FEATURED_PROJECT.image}
-                alt="Zed Project website preview"
+                alt="Grove website preview"
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-contain object-center"
