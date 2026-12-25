@@ -14,6 +14,7 @@ import AstonAutoStoreImage from "./assets/AstonAutoStore.webp";
 import GravityLabNgImage from "./assets/GravityLabNg.webp";
 import IGSLImage from "./assets/IGSL.webp";
 import RYDAImage from "./assets/RYDA.webp";
+import GroveImage from "./assets/Grove.webp";
 
 const MotionArticle = motion.article;
 const MotionH2 = motion.h2;
@@ -345,6 +346,28 @@ export default function RecentProjects() {
   const prefersReducedMotion = useReducedMotion();
 
   const projects = [
+    {
+      image: GroveImage,
+      category: "Social Gifting",
+      filterGroup: "saas",
+      title: "Grove",
+      role: "Fullstack Developer",
+      year: "2026",
+      description:
+        "Social gifting platform where friends and family send monetary gifts and personal wishes that hang as ornaments on an interactive tree.",
+      challenge:
+        "Making online gifting feel personal, celebratory, and shareable rather than a plain bank transfer.",
+      solution:
+        "Built an interactive tree-planting and ornament gifting experience with custom tree links, leaderboards, and seamless payment flows.",
+      highlights: [
+        "Custom shareable tree links (grove.gifts/yourname)",
+        "Interactive ornament wishes and live tree previews",
+        "Leaderboard, pricing tiers, and secure payment flows",
+      ],
+      tags: ["Next.js", "Tailwind", "Fullstack"],
+      links: "https://www.grove.ng/",
+      color: "bg-accent",
+    },
     {
       image: GravityLabNgImage,
       category: "Tech Agency",
