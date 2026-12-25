@@ -15,6 +15,7 @@ import GravityLabNgImage from "./assets/GravityLabNg.webp";
 import IGSLImage from "./assets/IGSL.webp";
 import RYDAImage from "./assets/RYDA.webp";
 import GroveImage from "./assets/Grove.webp";
+import TwaleImage from "./assets/Twale.webp";
 
 const MotionArticle = motion.article;
 const MotionH2 = motion.h2;
@@ -367,6 +368,28 @@ export default function RecentProjects() {
       tags: ["Next.js", "Tailwind", "Fullstack"],
       links: "https://www.zedproject.ng/",
       color: "bg-cyan-vivid",
+    },
+    {
+      image: TwaleImage,
+      category: "Logistics & Escrow",
+      filterGroup: "saas",
+      title: "Twale",
+      role: "Frontend Developer",
+      year: "2026",
+      description:
+        "Escrow-backed package delivery and logistics platform where payments stay protected until your package arrives safely.",
+      challenge:
+        "Building trust between senders, riders, and recipients in last-mile delivery where payment-on-delivery risks often cause friction.",
+      solution:
+        "Created a bold, trust-first landing experience showcasing pay-on-arrival escrow protection, interactive delivery demo, and mobile app onboarding.",
+      highlights: [
+        "Escrow-protected 'Paid on arrival' delivery workflow",
+        "Interactive product demo and safety-first messaging",
+        "Mobile app download flows for Google Play and App Store",
+      ],
+      tags: ["React", "Tailwind", "Logistics"],
+      links: "https://twale-landing.vercel.app/",
+      color: "bg-primary",
     },
     {
       image: GravityLabNgImage,
